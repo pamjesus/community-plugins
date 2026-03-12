@@ -45,7 +45,8 @@
     "Aaronsss/RH-Settings-Restore",
     "Dutch-Drone-Racing/RH-Plugin-EventAction-UDP-Message",
     "HazardCreative/RotorHazard-Idle-Race_Handler",
-    "i-am-grub/netpack-installer"
+    "i-am-grub/netpack-installer",
+	"pamjesus/RotorHazard-OBS-Websocks-Control-Plugin"
   ],
   "Other": [
     "Dutch-Drone-Racing/RH-Dropgate",

@@ -26,6 +26,7 @@
   "L1cardo/RH-Last-Race-Exporter",
   "L1cardo/RH-Pilot-CSV-Importer",
   "L1cardo/RH-Pilot-Local-Importer",
+  "pamjesus/RotorHazard-OBS-Websocks-Control-Plugin",
   "RotorHazard/Connector-FPVTrackSide",
   "RotorHazard/VRxC-ClearView2",
   "RotorHazard/VRxC-Fusion",
